@@ -1,0 +1,46 @@
+{
+ "repo": "3700-climate-apis-for-agents-by-agentpopulation",
+ "title": "Climate API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 3754,
+ "unique_urls": 3754,
+ "services": 615,
+ "formats": {
+  "json": 3549,
+  "csv": 40,
+  "xml": 57,
+  "geojson": 108
+ },
+ "categories": {
+  "Government & Open Data": 1266,
+  "Navigation & Geo/Maps": 1120,
+  "Transport & Mobility": 423,
+  "Environment": 257,
+  "Science": 239,
+  "Weather & Climate": 209,
+  "Hydrology & Oceans": 130,
+  "Statistics & Economy": 55,
+  "Hazards": 33,
+  "Health": 12,
+  "Energy": 6,
+  "Maritime": 4
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `climate`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Climate_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 3754
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
